@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hujo Apps</title>
+<meta name="description" content="Free creative apps from Houjok Studios that run in your browser: a photo editor, a video editor, a music maker, a 3D studio and a 3D game engine made for AI. Nothing to install.">
+<link rel="icon" href="images/houjok-studios-logo.png">
+<style>
+  :root { --bg: #040304; --card: #111317; --line: #23262d; --text: #eef0f3; --dim: #a3a9b4; --blue: #1f89f8; --green: #2ee59d; }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  a { color: inherit; }
+  :focus-visible { outline: 3px solid var(--blue); outline-offset: 3px; border-radius: 6px; }
+  .wrap { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
+  header { text-align: center; padding: 40px 0 8px; }
+  header img { width: 150px; height: 150px; display: block; margin: 0 auto 4px; }
+  h1 { font-size: clamp(32px, 6vw, 48px); line-height: 1.1; margin: 0 0 10px; letter-spacing: -.02em; }
+  .lead { color: var(--dim); font-size: 18px; max-width: 620px; margin: 0 auto 22px; }
+  .row { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+  .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 46px; padding: 0 20px; border-radius: 12px; font-weight: 650; text-decoration: none; border: 1px solid var(--line); background: #171a20; }
+  .btn:hover { background: #1d2129; }
+  .btn.primary { background: var(--blue); border-color: var(--blue); color: #fff; }
+  .btn.primary:hover { background: #3796fa; }
+  h2 { font-size: 24px; margin: 48px 0 6px; letter-spacing: -.01em; }
+  .sub { color: var(--dim); margin: 0 0 18px; }
+  .grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 16px; overflow: hidden; display: flex; flex-direction: column; }
+  .card img { width: 100%; height: auto; min-height: 0; flex: none; aspect-ratio: 16 / 10; object-fit: cover; display: block; background: #0b0c0f; border-bottom: 1px solid var(--line); }
+  .card .body { padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 6px; flex: 1; }
+  .card h3 { margin: 0; font-size: 19px; }
+  .card p { margin: 0 0 10px; color: var(--dim); flex: 1; }
+  .card .btn { align-self: flex-start; }
+  .tag { display: inline-block; font-size: 12px; font-weight: 700; letter-spacing: .02em; color: #062b1b; background: var(--green); border-radius: 999px; padding: 2px 10px; margin-left: 6px; vertical-align: 3px; }
+  .engine { display: grid; grid-template-columns: 1.3fr 1fr; gap: 0; }
+  .engine img { aspect-ratio: auto; height: 100%; border-bottom: 0; border-right: 1px solid var(--line); }
+  .chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 4px 0 12px; }
+  .chip { display: inline-flex; align-items: center; min-height: 44px; padding: 0 14px; border-radius: 10px; border: 1px solid var(--line); background: #171a20; text-decoration: none; font-weight: 600; }
+  .chip:hover { background: #1d2129; }
+  .chip.soon { color: var(--dim); border-style: dashed; background: none; }
+  ul.ai { margin: 0 0 12px; padding-left: 20px; color: var(--dim); }
+  ul.ai li { margin: 2px 0; }
+  .note { color: var(--dim); font-size: 14px; }
+  footer { border-top: 1px solid var(--line); margin-top: 56px; padding: 22px 0 40px; color: var(--dim); font-size: 14px; }
+  footer a { color: var(--text); }
+  @media (max-width: 760px) { .grid { grid-template-columns: 1fr; } .engine { grid-template-columns: 1fr; } .engine img { border-right: 0; border-bottom: 1px solid var(--line); aspect-ratio: 16 / 10; height: auto; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <img src="images/houjok-studios-logo.png" alt="Houjok Studios logo: a blue H above the words HOUJOK STUDIO" width="150" height="150">
+    <h1>Hujo Apps</h1>
+    <p class="lead">Free creative apps that run right here in your browser. Nothing to install, no account. Pick an app and click Open.</p>
+    <div class="row">
+      <a class="btn" href="https://github.com/Houjok2/hujo-apps">Source code on GitHub</a>
+      <a class="btn" href="https://github.com/Houjok2/hujo-apps/archive/refs/heads/main.zip">Download all apps (ZIP)</a>
+    </div>
+  </header>
+
+  <h2>Apps</h2>
+  <p class="sub">Chrome or Edge on a computer works best for the video, music and 3D apps.</p>
+  <div class="grid">
+    <article class="card">
+      <img src="images/thumbs/hujo-photo.jpg" alt="Hujo Photo with its sample picture open, showing the tools, color picker and layers" loading="lazy" width="960" height="600">
+      <div class="body"><h3>Hujo Photo</h3><p>Layered photo editor: layers and masks, selections, brushes, adjustments, filters and text.</p><a class="btn primary" href="apps/hujo-photo/">Open Hujo Photo</a></div>
+    </article>
+    <article class="card">
+      <img src="images/thumbs/hujo-cut.jpg" alt="Hujo Cut with its sample project in the monitors, project bin and timeline" loading="lazy" width="960" height="600">
+      <div class="body"><h3>Hujo Cut</h3><p>Multi-track video editor with effects, color scopes, an audio mixer and a 3D titles studio.</p><a class="btn primary" href="apps/hujo-cut/">Open Hujo Cut</a></div>
+    </article>
+    <article class="card">
+      <img src="images/thumbs/hujo-sound.jpg" alt="Hujo Sound Pro with drum, bass and keys tracks and the mixer open" loading="lazy" width="960" height="600">
+      <div class="body"><h3>Hujo Sound</h3><p>Music maker, from quick beats to a full studio with a drummer, bass player and keys.</p><a class="btn primary" href="apps/hujo-sound/">Open Hujo Sound</a></div>
+    </article>
+    <article class="card">
+      <img src="images/thumbs/hujo-4d.jpg" alt="Hujo 4D with a night scene of a car on a road and a timeline split into camera shots" loading="lazy" width="960" height="600">
+      <div class="body"><h3>Hujo 4D</h3><p>3D modeling, animation and physics studio, with cameras and a shot timeline.</p><a class="btn primary" href="apps/hujo-4d/">Open Hujo 4D</a></div>
+    </article>
+  </div>
+
+  <h2>Hujo Engine <span class="tag">Made for AI</span></h2>
+  <p class="sub">A 3D game engine where every game is a short script that you, or any AI, can write.</p>
+  <article class="card engine">
+    <img src="images/thumbs/hujo-engine-7.jpg" alt="Hujo Engine 7 with the Reference Forest script on the left and the forest trail it builds on the right" loading="lazy" width="960" height="600">
+    <div class="body">
+      <h3>Hujo Engine 7 <span class="note">(newest)</span></h3>
+      <ul class="ai">
+        <li><b>Hujo Game Script:</b> plain text that any AI can write, read and fix</li>
+        <li><b>AI guide:</b> copy it into any AI chat to teach it the language</li>
+        <li><b>Connect AI (MCP):</b> Claude Code, Codex or Antigravity build and play-test games on their own (needs the engine running on your computer: see its README)</li>
+      </ul>
+      <div class="row" style="justify-content:flex-start"><a class="btn primary" href="engine/hujo-engine-7/">Open Hujo Engine 7</a></div>
+      <p class="note" style="margin:16px 0 6px">Earlier versions:</p>
+      <div class="chips">
+        <a class="chip" href="engine/hujo-engine-6/">Engine 6</a>
+        <a class="chip" href="engine/hujo-engine-5/">Engine 5</a>
+        <a class="chip" href="engine/hujo-engine-4/">Engine 4</a>
+        <a class="chip" href="engine/hujo-engine-3/">Engine 3</a>
+        <a class="chip" href="engine/hujo-engine-2/">Engine 2</a>
+        <a class="chip" href="engine/hujo-engine-1/">Engine 1</a>
+        <span class="chip soon">Engine 7.1: coming soon</span>
+      </div>
+    </div>
+  </article>
+
+  <footer>
+    Made by Houjok Studios. The apps are free and open source under the <a href="https://github.com/Houjok2/hujo-apps/blob/main/LICENSE">MIT License</a>; the Houjok Studios name and logo are not.
+    New versions come out every week: see the <a href="https://github.com/Houjok2/hujo-apps/blob/main/CHANGELOG.md">update log</a>.
+  </footer>
+</div>
+</body>
+</html>

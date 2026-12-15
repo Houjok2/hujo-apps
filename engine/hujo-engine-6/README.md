@@ -1,0 +1,89 @@
+# Hujo Engine 6
+
+Version 6 of the Hujo 3D game engine. Make 3D games from a few lines of script, right in your browser.
+
+Part of [Hujo Apps](../../README.md) by Houjok Studios.
+
+![Hujo Engine: Made for AI](https://img.shields.io/badge/Hujo_Engine-Made_for_AI-2ee59d)
+
+**Made for AI.** Games are short Hujo Game Script files that any AI can write, the built-in AI guide can be copied into any AI chat to teach it the language, and AI apps like Claude Code, Codex and Antigravity can connect and build games themselves (see [Connect an AI app](#connect-an-ai-app-mcp)).
+
+![Hujo Engine 6 with a short script on the left and the person it builds, Maya, standing in a forest on the right](../../images/screenshots/hujo-engine-6.jpg)
+
+## Features
+
+- Games are short, readable **Hujo Game Script** files that you, or any AI, can write
+- Built-in lighting, physics, enemies and sound
+- **Coach** that checks your script and suggests fixes
+- **AI guide** to help you write games
+- **Claude** tab: Claude writes games for you inside the Claude app, and the same tab links Claude Code, Codex or Antigravity through MCP (see [Connect an AI app](#connect-an-ai-app-mcp))
+- **Games**, **Library**, **Model**, **Land**, **Animate** and **Cine** tabs for starting games, building your world and making cutscenes
+- Export toward Unity, Unreal, Godot and Roblox
+- Picture quality settings, from Cinematic to Low (fast)
+
+**New in Engine 6:**
+- **Hujoanize 3 people**: every `human` is one sculpted, smooth-skinned body, with a face that has eyelids and lips, real hands, and clothes and hair sculpted on. Faces blink, look around, talk and show a mood
+- `graphics people=ultra|high|medium|low` sets how detailed people are (low gives the older blocky people)
+- **MK1 upscaling**: `graphics mk1=` draws the game at a lower resolution and rebuilds it sharp at full size. It's an upscaler written in code, not a trained AI model
+- **Weather patterns** that change by season, ground, rocks and plants that get wet in the rain and dry slowly, and breath you can see when it's cold
+- **Multi-camera cutscenes**: put shots on their own camera tracks and cut or glide between them with `switch` lines
+- A boot screen while the engine starts
+
+Engine 6 builds on [Engine 5](../hujo-engine-5/).
+
+## Run it
+
+**Online:** [open Hujo Engine 6 in your browser](https://houjok2.github.io/hujo-apps/engine/hujo-engine-6/). Nothing to download.
+
+**On your computer:**
+
+1. [Download Hujo Apps](https://github.com/Houjok2/hujo-apps/archive/refs/heads/main.zip) and unzip it.
+2. In the unzipped `hujo-apps-main` folder, open `engine/hujo-engine-6` and double-click `index.html`. It opens in your browser.
+
+Step-by-step help for Mac and Windows: [Download and run](../../README.md#download-and-run).
+
+## Connect an AI app (MCP)
+
+At the bottom of the **Claude** tab, the **Connect Claude Code, Codex or Antigravity** card links an AI app on your computer to the engine through MCP. Claude Code, Codex and Antigravity are set up for you.
+
+Your AI app gets 11 tools: read the guide, read and edit the script, check it, list objects, take a screenshot, play, stop, load starter games and get modeling help. You watch the game change in your browser while it works.
+
+You need [Node.js](https://nodejs.org) 18 or newer.
+
+1. Open the engine, go to the **Claude** tab, and click **Download hujo-mcp.mjs** in that card. Save it in this folder, next to `index.html`. (The card can also download a copy of the engine page, if you'd rather keep the two files somewhere else.)
+2. Add the server to your AI app, using the full path to `hujo-mcp.mjs`. For Claude Code:
+
+   ```bash
+   claude mcp add hujo -- node /full/path/to/hujo-mcp.mjs
+   ```
+
+   The card shows the setup for Codex and Antigravity too.
+3. Your AI app starts the server. Open `http://localhost:7777` in your browser and keep that tab open while the AI works. The status bar shows **AI linked** when it's connected.
+
+To use a different port, set `HUJO_PORT` in the server's environment, then open that port in your browser instead.
+
+## Works only inside Claude
+
+Hujo Engine 6 was built in Claude. These features need the Claude app:
+
+- **Make it with Claude** in the Claude tab: describe a game and Claude writes the script. Anywhere else, the tab says Claude isn't connected. Copy the **AI guide** into any AI chat instead, or link an AI app through MCP (above).
+- **My games** cloud save, which stores your games in your Claude account. Outside Claude, use **Export** to keep a copy of your game.
+- Native save dialogs. Outside Claude, exports use your browser's normal download.
+
+Everything else works in any modern browser.
+
+## Needs the internet for
+
+- Nothing. The engine, including three.js, is packed into the single `index.html`, so it works offline.
+
+## Files
+
+| File | What it is |
+|---|---|
+| `index.html` | The whole engine, with three.js (MIT) built in |
+
+## License
+
+MIT, like the rest of Hujo Apps. See the [LICENSE](../../LICENSE) and [third-party notices](../../THIRD_PARTY_NOTICES.md).
+
+Changes to this app are listed in the [update log](../../CHANGELOG.md).
