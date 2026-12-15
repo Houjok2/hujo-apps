@@ -27,6 +27,13 @@ HOW TO ADD AN ENTRY
 #### Removed
 - The trailers, for now. They will come back once they are remade with the new name.
 
+### Hujo Engine 7.1
+#### Added
+- Hujo Engine 7.1, the newest engine, in `engine/hujo-engine-7.1`.
+- Mechanics, each in one line of script: rides (car, truck, kart, bike, horse, hoverboard, boat, plane and helicopter), levers, buttons, pressure plates, trigger zones, carry and throw, ladders, talking characters, items, weapons (sword, blaster, rifle, shotgun, rocket launcher and bow), breakables, variables, rules, custom keys and races. Exported HTML games keep them.
+- Mechanics Playground starter game that shows all of them.
+- MK2 upscaling tracks moving people and objects with motion vectors and is on Auto by default. Screen-space indirect light, softer shadows, and Settings controls for both.
+
 ### Hujo Engine 5, 6 and 7
 #### Added
 - Hujo Engine 5: graphics presets, time of day, weather, Hujoanize 2.0 characters, Hujo Cinematics cutscenes (new Cine tab), film-style effects and The Forgotten Valley starter game.

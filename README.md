@@ -22,8 +22,8 @@ Or **[download Hujo Apps](https://github.com/Houjok2/hujo-apps/archive/refs/head
 | **Hujo Engine 4** | Builds on Engine 3 with further improvements | [Open](https://houjok2.github.io/hujo-apps/engine/hujo-engine-4/) | [`engine/hujo-engine-4`](engine/hujo-engine-4/) |
 | **Hujo Engine 5** | Adds graphics presets, weather, time of day and cutscenes | [Open](https://houjok2.github.io/hujo-apps/engine/hujo-engine-5/) | [`engine/hujo-engine-5`](engine/hujo-engine-5/) |
 | **Hujo Engine 6** | Adds Hujoanize 3 people with real faces, and MK1 upscaling | [Open](https://houjok2.github.io/hujo-apps/engine/hujo-engine-6/) | [`engine/hujo-engine-6`](engine/hujo-engine-6/) |
-| **Hujo Engine 7** | Newest engine in this repo: MK2 upscaling, Animation Studio and Roblox export | [Open](https://houjok2.github.io/hujo-apps/engine/hujo-engine-7/) | [`engine/hujo-engine-7`](engine/hujo-engine-7/) |
-| **Hujo Engine 7.1** | **Coming soon** | | |
+| **Hujo Engine 7** | Adds MK2 upscaling, Animation Studio and Roblox export | [Open](https://houjok2.github.io/hujo-apps/engine/hujo-engine-7/) | [`engine/hujo-engine-7`](engine/hujo-engine-7/) |
+| **Hujo Engine 7.1** | Newest engine: Mechanics (rides, weapons, levers, ladders, races and rules) | [Open](https://houjok2.github.io/hujo-apps/engine/hujo-engine-7.1/) | [`engine/hujo-engine-7.1`](engine/hujo-engine-7.1/) |
 
 Every folder has its own README that explains what the app does and how to run it.
 
@@ -33,7 +33,7 @@ Every folder has its own README that explains what the app does and how to run i
 
 To keep the apps on your computer, download them. You only need a web browser. Chrome or Edge on a computer works best.
 
-**1. Download.** Click **[Download Hujo Apps](https://github.com/Houjok2/hujo-apps/archive/refs/heads/main.zip)**. It's one ZIP file, about 70 MB.
+**1. Download.** Click **[Download Hujo Apps](https://github.com/Houjok2/hujo-apps/archive/refs/heads/main.zip)**. It's one ZIP file, about 20 MB.
 (Or click the green **Code** button at the top of this page, then **Download ZIP**.)
 
 **2. Unzip it.**
@@ -51,7 +51,7 @@ You now have a folder called `hujo-apps-main`.
 | Hujo Cut | `apps/hujo-cut/index.html` |
 | Hujo Sound | `apps/hujo-sound/index.html` |
 | Hujo 4D | `apps/hujo-4d/index.html` |
-| Hujo Engine 1 to 7 | `engine/hujo-engine-7/index.html` (or `hujo-engine-1` to `hujo-engine-6`) |
+| Hujo Engine 1 to 7.1 | `engine/hujo-engine-7.1/index.html` (or `hujo-engine-1` to `hujo-engine-7`) |
 
 If it opens in a different program, right-click `index.html`, choose **Open With**, and pick your browser.
 
@@ -106,7 +106,7 @@ Every version of Hujo Engine is built so an AI can make games with it:
 <td width="50%" valign="top"><a href="apps/hujo-4d/"><img src="images/screenshots/hujo-4d.jpg" alt="Hujo 4D with a night scene of a car on a road and a timeline split into camera shots"></a><br><b>Hujo 4D</b>: the Movie cutscene starter, a night scene cut into five camera shots on the timeline.</td>
 </tr>
 <tr>
-<td colspan="2"><a href="engine/hujo-engine-7/"><img src="images/screenshots/hujo-engine-7.jpg" alt="Hujo Engine 7 with the Reference Forest script on the left and the forest trail it builds on the right"></a><br><b>Hujo Engine 7</b>: the script on the left builds the 3D forest on the right. Engines 1 to 6 have their own screenshots in their folders.</td>
+<td colspan="2"><a href="engine/hujo-engine-7.1/"><img src="images/screenshots/hujo-engine-7.1.jpg" alt="Hujo Engine 7.1 with the Mechanics Playground script on the left, and on the right its row of rides, a truck, two cars, a kart, a bike and a horse, next to a glowing race gate"></a><br><b>Hujo Engine 7.1</b>: the Mechanics Playground starter game. Every ride on the right is one line of the script on the left. Engines 1 to 7 have their own screenshots in their folders.</td>
 </tr>
 </table>
 
@@ -133,7 +133,7 @@ player at=0,0,10
 human name=Maya at=0,0,6 hair=long:3b2a20 top=hoodie:2f7f6d shoes=boots lookat=player
 ```
 
-**Next up: Hujo Engine 7.1, coming soon.**
+**Newest: [Hujo Engine 7.1](engine/hujo-engine-7.1/)** adds Mechanics: cars, boats, planes and other rides, weapons, levers, ladders, races and rules, each in one line of script.
 
 ## Updates
 

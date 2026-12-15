@@ -1,6 +1,6 @@
 # Hujo Engine 7
 
-Version 7 of the Hujo 3D game engine, and the newest one in this repo. Make 3D games from a few lines of script, right in your browser.
+Version 7 of the Hujo 3D game engine. Make 3D games from a few lines of script, right in your browser.
 
 Part of [Hujo Apps](../../README.md) by Houjok Studios.
 
@@ -28,7 +28,7 @@ Part of [Hujo Apps](../../README.md) by Houjok Studios.
 - **Animation Studio** in the Animate tab: pick a person and a joint, set keys on a timeline, ease, copy, paste, mirror, presets and a dope sheet. Each key is written into your script as a `pose` line
 - **Roblox place and model export**: a Roblox place (`.rbxlx`) that opens in Roblox Studio, or a model (`.rbxmx`) to insert into an open place. People become R6 characters with Motor6D joints, and their pose keys become KeyframeSequences
 
-Engine 7 builds on [Engine 6](../hujo-engine-6/). **Hujo Engine 7.1 is coming soon.**
+Engine 7 builds on [Engine 6](../hujo-engine-6/). The newer [Hujo Engine 7.1](../hujo-engine-7.1/) adds Mechanics: rides, weapons, levers, ladders, races and rules.
 
 ## Run it
 
